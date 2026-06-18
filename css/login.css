@@ -1,0 +1,133 @@
+a.button {
+  display: block;
+  width: 150px;
+  height: 40px;
+  margin: 100px auto;
+
+  text-transform: capitalize;
+  color: black;
+
+  border-radius: 10px;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0px 1px 2px lightgray;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    fill: #424750;
+    align-items: center;
+  }
+}
+p {
+  font-family: IRAN;
+  font-size: 15px;
+}
+.digi {
+  
+  box-shadow: 0px 0px 2px gray;
+  border-radius: 5px;
+  position: absolute;
+  left: 40%; 
+  top: 30%;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: start;
+  align-items: start;
+  gap: 30px;
+
+  .icon {
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    a{
+      img{
+        width: 30px;
+        height: 30px; 
+        position: absolute;
+        left: 90%;
+        top: 10px;
+      }
+    }
+
+    img {
+      width: 40%;
+      position: absolute;
+      
+    }
+  }
+  /* a.close{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: start;
+        align-items: center;
+     } */
+
+  .title {
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    align-items: start;
+    gap: 20px;
+    h1 {
+      font-family: IRAN;
+      font-size: medium;
+      text-align: right;
+    }
+    p {
+      font-family: IRAN;
+      font-size: 14px;
+      color: #8a858b;
+    }
+  }
+  input#form {
+    width: 328px;
+    height: 45px;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+  }
+  .placeholder {
+    font-family: IRAN;
+    padding: 0px 15px;
+    &:focus{
+        background-color: lightgray;
+        color: black;
+    }
+  }
+  .submit {
+    background-color: #ef4056;
+    width: 360px;
+    height: 45px;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    margin: 17px 0px;
+    cursor: pointer;
+  }
+  [value="ورود به دیجی‌کالا"] {
+    font-family: IRAN;
+    display: block;
+    color: white;
+  }
+  div.endoflogin {
+    p {
+      font-size: 12px;
+      color: #89878b;
+    }
+  }
+  .GO {
+    text-decoration: none;
+    color: #008eb2;
+  }
+}

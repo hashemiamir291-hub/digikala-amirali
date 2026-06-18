@@ -1,0 +1,12 @@
+.image-story4-contain {
+  display: flex;
+  flex-flow: row nowrap;
+  margin-top: 1%;
+  margin-right: 10%;
+  gap: 1%;
+  img {
+    width: 41.5%;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+}

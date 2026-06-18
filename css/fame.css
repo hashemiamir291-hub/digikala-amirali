@@ -1,0 +1,34 @@
+.fame-contain {
+    width: 76%;
+    height: 220px;
+    margin-right: 10%;
+    margin-top: 1%;
+    border-radius: 20px;
+    border: 1px solid lightgray;
+  .fame-text {
+    margin-right: 43%;
+    margin-top: 1%;
+      svg {
+        width: 24px;
+        height: 24px;
+        fill: #f9bc00;
+    }
+    h2{
+        font-family: iran;
+        font-weight: 200;
+    }
+  }
+  .fame-items{
+    margin-top: 1%;
+    margin-right: 2%;
+    display: flex;
+    gap: 2%;
+    img{
+        width: 8%;
+        &.border-left-img{
+            border-left: 2px solid lightgray;
+            padding: 5px;
+        }
+    }
+  }
+}

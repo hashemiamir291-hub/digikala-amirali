@@ -1,0 +1,68 @@
+.best-selling-conatin {
+  width: 75.5%;
+  height: 440px;
+  margin-right: 10%;
+  margin-top: 1%;
+  border-radius: 20px;
+  border: 1px solid lightgray;
+  .best-selling-text {
+    h2 {
+      margin-right: 41.8%;
+      position: relative;
+      top: 20px;
+      font-family: iran;
+      font-size: 22px;
+      font-weight: 200;
+      svg {
+        width: 24px;
+        height: 24px;
+        fill: #f9a825;
+      }
+    }
+    a{
+        position: absolute;
+        right: 78%;
+        top: 398.2%;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-family: iran;
+        color: #1672dd;
+    }
+  }
+  .selling-items{
+    display: flex;
+    flex-flow: column wrap;
+    img{
+        position: relative;
+        top: 60px;
+        width: 8%;
+    }
+    .span1{
+      position: absolute;
+      right: 17%;
+      top: 408.2%;
+      font-size: 40px;
+      font-family: iran;
+      color: #1672dd;
+      font-weight: bold;
+    }
+    .span2{
+      position: absolute;
+      right: 17%;
+      top: 420.2%;
+      font-size: 40px;
+      font-family: iran;
+      color: #1672dd;
+      font-weight: bold;
+    }
+    .span3{
+      position: absolute;
+      right: 17%;
+      top: 433%;
+      font-size: 40px;
+      font-family: iran;
+      color: #1672dd;
+      font-weight: bold;
+    }
+  }
+}

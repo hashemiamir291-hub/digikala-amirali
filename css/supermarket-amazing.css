@@ -1,0 +1,198 @@
+.supermarket-amazing-contain {
+  width: 80%;
+  height: 150px;
+  margin-right: 10%;
+  margin-top: 1%;
+  background-color: rgb(226, 214, 214);
+  background-image: url(../images/supermarket/freshPattern.svg);
+  border-radius: 30px;
+  box-shadow: 1px 1px 5px lightgray;
+  .supermarket-images {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1px;
+    img {
+      margin-top: 3%;
+      margin-right: 3%;
+    }
+    .market-percent {
+      width: 7%;
+      height: 35px;
+      background-color: #119750;
+      position: absolute;
+      top: 163.8%;
+      right: 34%;
+      border-radius: 50px;
+      span {
+        position: relative;
+        top: 20%;
+        right: 20%;
+        font-family: iran;
+        font-size: 14px;
+        color: white;
+      }
+    }
+  }
+  .supermarket-items {
+    .sitem1 {
+      position: absolute;
+      top: 160.4%;
+      right: 70%;
+      img {
+        width: 30%;
+        border-radius: 50%;
+      }
+      .item-per {
+        position: absolute;
+        top: 75%;
+        width: 10%;
+        height: 20px;
+        background-color: #d32f2f;
+        border-radius: 10px;
+        span {
+          font-family: iran;
+          font-size: 12px;
+          margin-right: 10%;
+          color: white;
+        }
+      }
+    }
+    .sitem2 {
+      position: absolute;
+      top: 160.4%;
+      right: 64.7%;
+      img {
+        width: 30%;
+        border-radius: 50%;
+      }
+      .item-per {
+        position: absolute;
+        top: 75%;
+        width: 10%;
+        height: 20px;
+        background-color: #d32f2f;
+        border-radius: 10px;
+        span {
+          font-family: iran;
+          font-size: 12px;
+          margin-right: 10%;
+          color: white;
+        }
+      }
+    }
+    .sitem3 {
+      position: absolute;
+      top: 160.4%;
+      right: 59.4%;
+      img {
+        width: 30%;
+        border-radius: 50%;
+      }
+      .item-per {
+        position: absolute;
+        top: 75%;
+        width: 10%;
+        height: 20px;
+        background-color: #d32f2f;
+        border-radius: 10px;
+        span {
+          font-family: iran;
+          font-size: 12px;
+          margin-right: 10%;
+          color: white;
+        }
+      }
+    }
+    .sitem4 {
+      position: absolute;
+      top: 160.4%;
+      right: 54.3%;
+      img {
+        width: 30%;
+        border-radius: 50%;
+      }
+      .item-per {
+        position: absolute;
+        top: 75%;
+        width: 10%;
+        height: 20px;
+        background-color: #d32f2f;
+        border-radius: 10px;
+        span {
+          font-family: iran;
+          font-size: 12px;
+          margin-right: 10%;
+          color: white;
+        }
+      }
+    }
+    .sitem5 {
+      position: absolute;
+      top: 160.4%;
+      right: 49.2%;
+      img {
+        width: 30%;
+        border-radius: 50%;
+      }
+      .item-per {
+        position: absolute;
+        top: 75%;
+        width: 10%;
+        height: 20px;
+        background-color: #d32f2f;
+        border-radius: 10px;
+        span {
+          font-family: iran;
+          font-size: 12px;
+          margin-right: 10%;
+          color: white;
+        }
+      }
+    }
+    .sitem6 {
+      position: absolute;
+      top: 160.4%;
+      right: 44%;
+      img {
+        width: 30%;
+        border-radius: 50%;
+      }
+      .item-per {
+        position: absolute;
+        top: 75%;
+        width: 10%;
+        height: 20px;
+        background-color: #d32f2f;
+        border-radius: 10px;
+        span {
+          font-family: iran;
+          font-size: 12px;
+          margin-right: 10%;
+          color: white;
+        }
+      }
+    }
+    .alot {
+      position: absolute;
+      top: 163.2%;
+      right: 77%;
+      width: 8%;
+      height: 40px;
+      background-color: white;
+      border-radius: 50px;
+      span {
+        display: flex;
+        gap: 10px;
+        color: #029a49;
+        font-family: iran;
+        margin-right: 10%;
+        margin-top: 5%;
+        svg {
+          width: 20px;
+          height: 20px;
+          fill: #029a49;
+        }
+      }
+    }
+  }
+}
